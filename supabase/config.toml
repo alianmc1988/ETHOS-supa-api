@@ -1,0 +1,13 @@
+project_id = "ethos"
+
+[api]
+enabled = true
+
+[functions.analyze-reflection]
+verify_jwt = false
+
+[functions.generate-microstep]
+verify_jwt = true
+
+[functions.complete-daily]
+verify_jwt = true
